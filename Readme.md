@@ -5,11 +5,11 @@ An end-to-end machine learning project for a digital banking early-warning syste
 ## Repository Structure
 
 ```text
-.
-├── Risk_Alert_Classifier_Executed_Updated.ipynb
-├── Risk_Alert_Classifier_Dataset_4600.xlsx
-├── Risk_Alert_Classifier.pdf
-└── README.md
+|---Readme.md
+├── Risk_Alert_Classifier_Theoretical Aspect.pdf   
+├── Risk_Alert_Classifier.ipynb                 
+├── Risk_Alert_Classifier_Dataset.xlsx
+└── project_requirements.txt
 ```
 
 ## Dataset
