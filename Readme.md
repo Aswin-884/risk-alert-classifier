@@ -14,14 +14,14 @@ An end-to-end machine learning project for a digital banking early-warning syste
 
 ## Dataset
 
-* **File:** `Risk_Alert_Classifier_Dataset_4600.xlsx` (sheet: `Risk_Alert_Classifier_Dataset_4`)
+* **File:** `Risk_Alert_Classifier_Dataset.xlsx` (sheet: `Risk_Alert_Classifier_Dataset_4`)
 * **Size:** 4,600 records, 19 columns, 0 duplicate rows
 * **Class Imbalance:** `risk_status = 0` (4,043 / 87.89%) vs. `risk_status = 1` (557 / 12.11%)
 * **Missing Values:** Present in `credit_score` (216), `annual_income_inr` (166), `credit_utilization_ratio` (147), `employment_type` (144), `age` (140), `monthly_spend_inr` (129), and `region` (102).
 
 ## Project Structure & Workflow
 
-All conceptual notes, preprocessing, modeling, tuning, and charts are contained in **`Risk_Alert_Classifier_Executed_Updated.ipynb`**:
+All conceptual notes, preprocessing, modeling, tuning, and charts are contained in **`Risk_Alert_Classifier.ipynb`**:
 
 * **Part A — Conceptual Overview:** Logistic Regression, accuracy limitations on imbalanced data, Type-I vs. Type-II errors, Precision/Recall/F1/TPR/FPR, AUC-ROC, and imbalance challenges.
 * **Part B — Data Preparation & EDA:** Stratified 80/20 train-test split, leakage-safe multivariate `KNNImputer` (with mode + one-hot encoding for categoricals and scaling for numeric features), plus EDA charts (target balance, missingness, credit score by risk).
@@ -34,14 +34,14 @@ All conceptual notes, preprocessing, modeling, tuning, and charts are contained 
 
 ## How to Run
 
-1. Place `Risk_Alert_Classifier_Dataset_4600.xlsx` in the same directory as the notebook.
+1. Place `Risk_Alert_Classifier_Dataset.xlsx` in the same directory as the notebook.
 2. Install dependencies:
 
    ```bash
    pip install pandas numpy matplotlib seaborn openpyxl scikit-learn
    ```
 
-3. Open `Risk_Alert_Classifier_Executed_Updated.ipynb` in Jupyter / VS Code / Colab and run cells in order.
+3. Open `Risk_Alert_Classifier.ipynb` in Jupyter / VS Code / Colab and run cells in order.
 
 ## Notes & Caveats
 
